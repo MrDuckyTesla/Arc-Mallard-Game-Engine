@@ -1,7 +1,7 @@
 # Quick Statistics <br>
 
 Start Date:  7/11/2024 <br>
-Last Updated:  9/8/2026 <br>
+Last Updated:  11/22/2026 <br>
 Current Version 0.1.3.8 <br>
 
 ![Repo Size](https://img.shields.io/github/repo-size/MrDuckyTesla/Game-Engine)
